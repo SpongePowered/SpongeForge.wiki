@@ -26,5 +26,5 @@
 
 ## FAQ
 1. Where do I type 'command'?
-For windows do: SHIFT + RIGHTCLICK in to your repo folder and select "open CMD here".
-For Linux and Mac: Open Terminal type `cd /your/workspacefolder` and type these commands their (not use `./gradlew` instead of `gradlew`)
+* For windows do: SHIFT + RIGHTCLICK in to your repo folder and select "open CMD here".
+* For Linux and Mac: Open Terminal type `cd /your/workspacefolder` and type these commands their (not use `./gradlew` instead of `gradlew`)
