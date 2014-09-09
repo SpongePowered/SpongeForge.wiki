@@ -15,13 +15,13 @@
 ## Using Eclipse
 1. Do `gradlew eclipse`
 2. Startup Eclipse using your repo folder as workspace
-3. Add the following VM parameters to the server run configuration: `-fml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
+3. Add the following VM parameters to the server run configuration: `-Dfml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
 ![Eclipse](http://puu.sh/brNgg/031d520d0f.png)
 
 ## Using Idea
 1. Do `gradlew idea`
 2. Start up Idea and Open the project
-3. Add the following VM parameters to the server run configuration: `-fml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
+3. Add the following VM parameters to the server run configuration: `-Dfml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
 ![idea](http://puu.sh/brNkV/841b252ce7.png)
 
 ## FAQ
