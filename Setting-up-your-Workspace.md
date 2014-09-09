@@ -1,4 +1,4 @@
-# Setting up your Workspace
+This page helps you setting up your local workspace to start developing for (or with) sponge.
 
 ## Before you start make sure you have these installed:
 * [Java JDK installed](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Java 6 is recommended but not required for compilation. 
