@@ -1,5 +1,3 @@
-# FTB Continuum
-
 | <!--                spacer                --> | Latest Version | Recommended Version | Forge Version |
 | --------------------------------------------- | -------------- | ------------------- | ------------- |
 | ![Pack Logo](https://i.imgur.com/fJfuBZ7.png) | 1.0.2          | 1.0.2               | 14.23.3.2689  |
