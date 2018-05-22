@@ -1,1 +1,1 @@
-You can find our Official Documentation here: http://docs.spongepowered.org/
+You can find our Official Documentation here: https://docs.spongepowered.org/
