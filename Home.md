@@ -1,3 +1,1 @@
-Welcome to the Sponge wiki!
-
-Official Sponge link: http://www.spongepowered.org/
+You can find our Official Documentation here: http://docs.spongepowered.org/
